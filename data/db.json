@@ -45,8 +45,8 @@
    "id": "ehft2y",
    "name": "꿀",
    "kind": "other",
-   "stock": 0,
-   "unitCost": 0,
+   "stock": 500,
+   "unitCost": 53.8,
    "low": 0
   }
  ],
@@ -136,6 +136,12 @@
    "ingredientId": "jlxi24",
    "delta": 1000,
    "reason": "처음 등록"
+  },
+  {
+   "at": "2026. 12. 12. 01:06",
+   "ingredientId": "ehft2y",
+   "delta": 500,
+   "reason": "구매 2026-12-12 · 26,900원"
   }
  ]
 }
