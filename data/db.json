@@ -11,9 +11,9 @@
   },
   {
    "id": "wholewheat",
-   "name": "통밀가루",
+   "name": "오가그레인 백강 전립분",
    "kind": "flour",
-   "stock": -6.5,
+   "stock": 3000,
    "unitCost": 0,
    "low": 0
   },
@@ -95,6 +95,12 @@
    "at": "2026. 12. 12. 00:53",
    "ingredientId": "white",
    "delta": 3043.5,
+   "reason": "수동 수정"
+  },
+  {
+   "at": "2026. 12. 12. 00:53",
+   "ingredientId": "wholewheat",
+   "delta": 3006.5,
    "reason": "수동 수정"
   }
  ]
