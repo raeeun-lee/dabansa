@@ -3,9 +3,9 @@
  "ingredients": [
   {
    "id": "white",
-   "name": "백밀(강력분)",
+   "name": "오가그레인 백강백밀",
    "kind": "flour",
-   "stock": -43.5,
+   "stock": 3000,
    "unitCost": 0,
    "low": 0
   },
@@ -90,6 +90,12 @@
    "ingredientId": "white",
    "delta": -43.5,
    "reason": "스타터 리프레시"
+  },
+  {
+   "at": "2026. 12. 12. 00:53",
+   "ingredientId": "white",
+   "delta": 3043.5,
+   "reason": "수동 수정"
   }
  ]
 }
