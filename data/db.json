@@ -32,6 +32,14 @@
    "stock": 0,
    "unitCost": 0,
    "low": 0
+  },
+  {
+   "id": "qr04vg",
+   "name": "오가그레인 아리흑밀 통밀",
+   "kind": "flour",
+   "stock": 3000,
+   "unitCost": 0,
+   "low": 0
   }
  ],
  "recipes": [],
@@ -102,6 +110,12 @@
    "ingredientId": "wholewheat",
    "delta": 3006.5,
    "reason": "수동 수정"
+  },
+  {
+   "at": "2026. 12. 12. 00:54",
+   "ingredientId": "qr04vg",
+   "delta": 3000,
+   "reason": "처음 등록"
   }
  ]
 }
