@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "ingredients": [
+  {
+   "id": "white",
+   "name": "백밀(강력분)",
+   "kind": "flour",
+   "stock": -43.5,
+   "unitCost": 0,
+   "low": 0
+  },
+  {
+   "id": "wholewheat",
+   "name": "통밀가루",
+   "kind": "flour",
+   "stock": -6.5,
+   "unitCost": 0,
+   "low": 0
+  },
+  {
+   "id": "water",
+   "name": "물",
+   "kind": "water",
+   "stock": 0,
+   "unitCost": 0,
+   "low": 0
+  },
+  {
+   "id": "salt",
+   "name": "소금",
+   "kind": "other",
+   "stock": 0,
+   "unitCost": 0,
+   "low": 0
+  }
+ ],
+ "recipes": [],
+ "starter": {
+  "mode": "base",
+  "total": 100,
+  "seed": 6.5,
+  "base": {
+   "seed": 6.5,
+   "water": 43.5
+  },
+  "flours": [
+   {
+    "ingredientId": "wholewheat",
+    "ratio": 6.5
+   },
+   {
+    "ingredientId": "white",
+    "ratio": 43.5
+   }
+  ],
+  "log": [
+   {
+    "id": "e4koef",
+    "at": "2026. 12. 12. 00:48",
+    "mode": "base",
+    "total": 100,
+    "seed": 6.5,
+    "flour": 50,
+    "water": 43.5,
+    "flours": [
+     {
+      "ingredientId": "wholewheat",
+      "name": "통밀가루",
+      "g": 6.5
+     },
+     {
+      "ingredientId": "white",
+      "name": "백밀(강력분)",
+      "g": 43.5
+     }
+    ],
+    "cost": 0
+   }
+  ]
+ },
+ "stockLog": [
+  {
+   "at": "2026. 12. 12. 00:48",
+   "ingredientId": "wholewheat",
+   "delta": -6.5,
+   "reason": "스타터 리프레시"
+  },
+  {
+   "at": "2026. 12. 12. 00:48",
+   "ingredientId": "white",
+   "delta": -43.5,
+   "reason": "스타터 리프레시"
+  }
+ ]
+}
