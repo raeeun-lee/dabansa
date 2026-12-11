@@ -40,6 +40,14 @@
    "stock": 1000,
    "unitCost": 0,
    "low": 0
+  },
+  {
+   "id": "ehft2y",
+   "name": "꿀",
+   "kind": "other",
+   "stock": 0,
+   "unitCost": 0,
+   "low": 0
   }
  ],
  "recipes": [],
