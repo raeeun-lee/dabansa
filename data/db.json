@@ -13,8 +13,8 @@
    "id": "wholewheat",
    "name": "오가그레인 백강 전립분",
    "kind": "flour",
-   "stock": 0,
-   "unitCost": 0,
+   "stock": 2000,
+   "unitCost": 4.75,
    "low": 0
   },
   {
@@ -160,6 +160,12 @@
    "ingredientId": "qr04vg",
    "delta": -3000,
    "reason": "수동 수정"
+  },
+  {
+   "at": "2026. 12. 12. 01:08",
+   "ingredientId": "wholewheat",
+   "delta": 2000,
+   "reason": "구매 2026-12-12 · 9,500원"
   }
  ]
 }
