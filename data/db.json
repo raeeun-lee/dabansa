@@ -32,6 +32,14 @@
    "stock": 3000,
    "unitCost": 0,
    "low": 0
+  },
+  {
+   "id": "jlxi24",
+   "name": "올리브오일",
+   "kind": "other",
+   "stock": 1000,
+   "unitCost": 0,
+   "low": 0
   }
  ],
  "recipes": [],
@@ -114,6 +122,12 @@
    "ingredientId": "salt",
    "delta": 500,
    "reason": "구매 2026-12-12 · 3,700원"
+  },
+  {
+   "at": "2026. 12. 12. 01:05",
+   "ingredientId": "jlxi24",
+   "delta": 1000,
+   "reason": "처음 등록"
   }
  ]
 }
