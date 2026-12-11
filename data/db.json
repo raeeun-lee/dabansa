@@ -5,7 +5,7 @@
    "id": "white",
    "name": "오가그레인 백강백밀",
    "kind": "flour",
-   "stock": 3000,
+   "stock": 0,
    "unitCost": 0,
    "low": 0
   },
@@ -142,6 +142,12 @@
    "ingredientId": "ehft2y",
    "delta": 500,
    "reason": "구매 2026-12-12 · 26,900원"
+  },
+  {
+   "at": "2026. 12. 12. 01:07",
+   "ingredientId": "white",
+   "delta": -3000,
+   "reason": "수동 수정"
   }
  ]
 }
