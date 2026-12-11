@@ -29,8 +29,8 @@
    "id": "salt",
    "name": "소금",
    "kind": "other",
-   "stock": 0,
-   "unitCost": 0,
+   "stock": 500,
+   "unitCost": 7.4,
    "low": 0
   },
   {
@@ -116,6 +116,12 @@
    "ingredientId": "qr04vg",
    "delta": 3000,
    "reason": "처음 등록"
+  },
+  {
+   "at": "2026. 12. 12. 00:56",
+   "ingredientId": "salt",
+   "delta": 500,
+   "reason": "구매 2026-12-12 · 3,700원"
   }
  ]
 }
